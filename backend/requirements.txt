@@ -9,4 +9,5 @@ psycopg2-binary
 sqlalchemy  
 python-dotenv
 resend
+numpy
 psycopg
