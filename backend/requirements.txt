@@ -10,3 +10,4 @@ sqlalchemy
 python-dotenv
 resend
 numpy
+psycopg
